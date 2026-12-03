@@ -2,3 +2,5 @@
 2026-12-03 14:41:11 | target=example.com | FAILURE | whois=2 nmap=0 dig=0
 2026-12-03 14:42:15 | target=8.8.8.8 | FAILURE | whois=2 nmap=0 dig=0
 2026-12-03 14:50:01 | target=scanme.nmap.org | SUCCESS | whois=0 nmap=0 dig=0
+2026-12-03 14:50:06 | target=example.com | FAILURE | whois=2 nmap=0 dig=0
+2026-12-03 14:51:09 | target=8.8.8.8 | FAILURE | whois=2 nmap=0 dig=0
