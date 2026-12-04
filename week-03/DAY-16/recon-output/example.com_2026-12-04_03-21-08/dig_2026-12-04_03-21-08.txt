@@ -1,0 +1,22 @@
+
+; <<>> DiG 9.20.9-1-Debian <<>> example.com
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 45825
+;; flags: qr rd ra; QUERY: 1, ANSWER: 2, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1220
+; COOKIE: b72aac90c788ea4f010000006b127800965f5af6ebf9a647 (good)
+;; QUESTION SECTION:
+;example.com.			IN	A
+
+;; ANSWER SECTION:
+example.com.		199	IN	A	104.20.23.154
+example.com.		199	IN	A	172.66.147.243
+
+;; Query time: 56 msec
+;; SERVER: 10.0.2.3#53(10.0.2.3) (UDP)
+;; WHEN: Fri Dec 04 03:21:15 EST 2026
+;; MSG SIZE  rcvd: 100
+

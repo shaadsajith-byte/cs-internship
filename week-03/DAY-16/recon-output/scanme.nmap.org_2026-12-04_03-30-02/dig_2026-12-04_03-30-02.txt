@@ -1,0 +1,21 @@
+
+; <<>> DiG 9.20.9-1-Debian <<>> scanme.nmap.org
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 53132
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1220
+; COOKIE: 5606f81ca77a11f8010000006b127a1af84c7f586d7f1e80 (good)
+;; QUESTION SECTION:
+;scanme.nmap.org.		IN	A
+
+;; ANSWER SECTION:
+scanme.nmap.org.	650	IN	A	45.33.32.156
+
+;; Query time: 60 msec
+;; SERVER: 10.0.2.3#53(10.0.2.3) (UDP)
+;; WHEN: Fri Dec 04 03:30:13 EST 2026
+;; MSG SIZE  rcvd: 88
+

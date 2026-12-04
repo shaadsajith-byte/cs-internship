@@ -1,0 +1,21 @@
+
+; <<>> DiG 9.20.9-1-Debian <<>> 8.8.8.8
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 45265
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1220
+; COOKIE: f8183d0286887acf010000006b126edef8a8819381855078 (good)
+;; QUESTION SECTION:
+;8.8.8.8.			IN	A
+
+;; AUTHORITY SECTION:
+.			6375	IN	SOA	a.root-servers.net. nstld.verisign-grs.com. 2026120400 1800 900 604800 86400
+
+;; Query time: 96 msec
+;; SERVER: 10.0.2.3#53(10.0.2.3) (UDP)
+;; WHEN: Fri Dec 04 02:42:16 EST 2026
+;; MSG SIZE  rcvd: 139
+

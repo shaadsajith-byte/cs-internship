@@ -1,0 +1,12 @@
+Starting Nmap 7.95 ( https://nmap.org ) at 2026-12-04 02:42 EST
+Nmap scan report for example.com (172.66.147.243)
+Host is up (0.093s latency).
+Other addresses for example.com (not scanned): 104.20.23.154 2606:4700:10::6814:179a 2606:4700:10::ac42:93f3
+Not shown: 96 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+80/tcp   open  http
+443/tcp  open  https
+8080/tcp open  http-proxy
+8443/tcp open  https-alt
+
+Nmap done: 1 IP address (1 host up) scanned in 5.17 seconds
