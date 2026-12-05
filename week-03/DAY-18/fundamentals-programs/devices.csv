@@ -1,0 +1,4 @@
+IP,Hostname,Status
+192.168.1.1,Router,Active
+192.168.1.10,Server,Active
+10.0.0.5,Workstation,Inactive
