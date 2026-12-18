@@ -11,40 +11,6 @@
 - [Week 4: Security Fundamentals, Cryptography & Cloud](#week-4-security-fundamentals-cryptography--cloud)
 
 
-## Quick Finder
-
-
-| Boot process write-up | [week-01/DAY-01.pdf](week-01/DAY-01.pdf) |
-| Permissions, SUID/SGID/sticky bit, ACLs | [week-01/DAY-02.pdf](week-01/DAY-02.pdf) |
-| Custom systemd service and cron job | [week-01/DAY-03.pdf](week-01/DAY-03.pdf) |
-| Windows registry, NTFS vs ext4 | [week-01/DAY-04.pdf](week-01/DAY-04.pdf) |
-| PowerShell, Event ID 4624/4625 | [week-01/DAY-05.pdf](week-01/DAY-05.pdf) |
-| VirtualBox networking, snapshots, Docker | [week-01/DAY-06.pdf](week-01/DAY-06.pdf) |
-| Week 1 graded test | [week-01/DAY-07.pdf](week-01/DAY-07.pdf) |
-| OSI / TCP-IP layer map and encapsulation trace | [week-02/DAY-08.pdf](week-02/DAY-08.pdf) |
-| Subnetting | [week-02/DAY-09.pdf](week-02/DAY-09.pdf) |
-| ARP, switch vs router | [week-02/DAY-10.pdf](week-02/DAY-10.pdf) |
-| DNS and DHCP (`dig +trace`) | [week-02/DAY-11.pdf](week-02/DAY-11.pdf) |
-| Wireshark analysis | [week-02/DAY-12.pdf](week-02/DAY-12.pdf) |
-| Port table and Nmap scan comparison | [week-02/DAY-13.pdf](week-02/DAY-13.pdf) |
-| Week 2 graded test | [week-02/DAY-14.pdf](week-02/DAY-14.pdf) |
-| Bash scripts | [week-03/DAY-15/](week-03/DAY-15/) |
-| Recon automation script, cron output, log | [week-03/DAY-16/](week-03/DAY-16/) |
-| Python programs | [week-03/DAY-17/](week-03/DAY-17/) |
-| Python CLI tool (`ip-validator.py`) | [week-03/DAY-18/ip-validator.py](week-03/DAY-18/ip-validator.py) |
-| Git practice repository | [week-03/DAY-19/README.md](week-03/DAY-19/README.md) |
-| API-calling Python script | [week-03/DAY-20/github-api.py](week-03/DAY-20/github-api.py) |
-| Week 3 graded test | [week-03/DAY-21/](week-03/DAY-21/) |
-| CIA / AAA principles | [week-04/DAY-22/DAY-22.pdf](week-04/DAY-22/DAY-22.pdf) |
-| Hashing, self-signed certificate, TLS handshake | [week-04/DAY-23/](week-04/DAY-23/) |
-| MFA and password manager, Kerberos vs OAuth | [week-04/DAY-24/DAY-24.pdf](week-04/DAY-24/DAY-24.pdf) |
-| Malware and MITRE ATT&CK | [week-04/DAY-25/DAY-25.pdf](week-04/DAY-25/DAY-25.pdf) |
-| Four career tracks research | [week-04/DAY-26/DAY-26.pdf](week-04/DAY-26/DAY-26.pdf) |
-| Cloud and Shared Responsibility Model | [week-04/DAY-27/DAY-27.pdf](week-04/DAY-27/DAY-27.pdf) |
-| Week 4 graded test and capstone | [week-04/DAY-28/](week-04/DAY-28/) |
-
----
-
 ## Repository structure
 
 ```
